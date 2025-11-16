@@ -1,0 +1,17 @@
+{
+  "MONITOR_INDEX": 1,
+  "DELAY": 0.12,
+
+  "TABLE_MODEL_PATH": "D:/Code/Poker_bot/models/pokerdom_board3/weights/best.pt",
+  "TABLE_LABEL": "table",
+  "CARD_MODEL_PATH": "D:/Code/Poker_bot/runs/classify/train6/weights/best.pt",
+  "BANNER_MODEL_PATH": "D:/Code/Poker_bot/runs/classify/train_banners_scratch/weights/best.pt",
+  "DEALER_MODEL_PATH": "D:/Code/Poker_bot/runs/classify/train4/weights/best.pt",
+
+  "BOARD_SLOTS": "D:/Code/Poker_bot/backend/app/vision/config/card_slots.json",
+  "HAND_ZONES": "D:/Code/Poker_bot/backend/app/vision/config/player_cards.json",
+  "DEALER_ZONES": "D:/Code/Poker_bot/backend/app/vision/config/dealer_positions.json",
+  "BANNER_ZONES": "D:/Code/Poker_bot/backend/app/vision/config/banner_zones.json",
+  "PLAYERS_CFG": "D:/Code/Poker_bot/backend/app/vision/config/players.json",
+  "PLAYER_ORDER": ["1", "2", "3", "4", "5", "6", "7", "hero"]
+}

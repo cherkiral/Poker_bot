@@ -1,0 +1,43 @@
+{
+  "WINDOWS": {
+    "M": 5,
+    "K": 3,
+    "IMPUTE_WINDOW_SEC": 0.6,
+    "STAGE_WINDOW": 4
+  },
+  "THRESHOLDS": {
+    "MIN_CHANGE_ABS_BB": 0.5,
+    "TOL_STD_BB": 0.6,
+    "CARD_CONF_MIN": 0.55,
+    "BANNER_CONF_MIN": 0.60,
+    "Δ_CONF_BANNER": 0.12,
+    "P_MAJORITY": 0.6,
+    "N_CLEAR": 3
+  },
+  "WEIGHTS": {
+    "W_BANNER": 0.45,
+    "W_OCR": 0.35,
+    "W_CONSIST": 0.15,
+    "W_QUALITY": 0.05
+  },
+  "TIMERS": {
+    "COOLDOWN_SEC": 0.5,
+    "AGG_ACTIVE_TTL": 2.0
+  },
+  "IMPUTATION": {
+    "USE_STACK_DELTA": true,
+    "USE_POT_DELTA": true,
+    "PREFER_STACK_DELTA": true,
+    "MIN_IMPUTE_BET_BB": 1.0,
+    "ROUND_TO_BB": 0.25
+  },
+  "LEGALITY": {
+    "ALLOW_FRACTIONAL_BB": true,
+    "MIN_RAISE_RATIO": 2.0,
+    "EPS": 0.1
+  },
+  "OCR": {
+    "USE_PSM7_FIRST": true,
+    "FALLBACK_PSM6": true
+  }
+}
